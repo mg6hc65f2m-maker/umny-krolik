@@ -1,4 +1,106 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Контакты и запись — Умный кролик</title><link rel="stylesheet" href="style.css"></head><body>
-<header class="header"><a class="logo" href="index.html"><img src="assets/rabbit.png" alt="">Умный кролик</a><nav><a href="index.html">Главная</a><a href="about.html" target="_blank">О студии</a><a href="prices.html" target="_blank">Цены</a><a href="contacts.html" target="_blank">Контакты</a></nav><a class="button small" href="contacts.html" target="_blank">Записаться</a></header>
-<section class="page-hero"><p class="eyebrow">Детская студия · Калининград</p><h1>Контакты и запись</h1><p>Будем рады познакомиться с вами и вашим ребёнком.</p></section><main class="content"><div class="content-card"><h2>Где мы находимся</h2><p>Калининград, Московский проспект, 40, Балтийский бизнес-центр.</p><p>Информацию о парковке, доступе и удобствах студии можно уточнить при записи.</p><p><b>Телефон и мессенджеры:</b> проверьте и укажите актуальные контактные данные перед публикацией.</p></div>
-<h2>Оставить заявку</h2><form class="contact-form" id="booking"><input name="name" placeholder="Имя родителя" required><input name="phone" placeholder="Телефон для связи" required><select name="direction" required><option value="">Выберите направление</option><option>Английский язык</option><option>Подготовка к школе</option><option>Продлёнка</option><option>Начальная школа</option><option>Логопед</option><option>Мастер-класс</option></select><textarea name="comment" rows="4" placeholder="Возраст ребёнка и ваш вопрос"></textarea><button class="button" type="submit">Подготовить заявку</button></form><p class="fine">Форма пока демонстрационная: она откроет WhatsApp после настройки номера в script.js. Данные не сохраняются на сайте.</p><p><a class="button" href="contacts.html" target="_blank">Записаться на занятие 💗</a></p></main><footer>🐰 Умный кролик · Калининград</footer><script src="script.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Контакты — Умный кролик</title>
+  <meta name="description" content="Свяжитесь с детской студией Умный кролик в Калининграде.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">🐰 Умный кролик</a>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="about.html">О студии</a>
+      <a href="prices.html">Цены</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <h1>Свяжитесь с нами 💗</h1>
+
+  <p>
+    Будем рады ответить на ваши вопросы и помочь выбрать занятия для ребёнка.
+  </p>
+
+  <div class="tile">
+    <h2>WhatsApp</h2>
+    <p>+7 995 672-13-45</p>
+    <a class="button" href="https://wa.me/79956721345" target="_blank" rel="noopener">
+      Написать в WhatsApp
+    </a>
+  </div>
+
+  <div class="tile">
+    <h2>Telegram</h2>
+    <p>@snowwyess</p>
+    <a class="button" href="https://t.me/snowwyess" target="_blank" rel="noopener">
+      Написать в Telegram
+    </a>
+  </div>
+
+  <div class="tile">
+    <h2>MAX</h2>
+    <p>+7 906 213-28-49</p>
+    <p>Найдите нас в MAX по номеру телефона.</p>
+  </div>
+
+  <div class="tile">
+    <h2>Оставить заявку</h2>
+
+    <form id="booking">
+      <p>
+        <label for="name">Ваше имя</label><br>
+        <input id="name" name="name" type="text" required>
+      </p>
+
+      <p>
+        <label for="phone">Ваш телефон</label><br>
+        <input id="phone" name="phone" type="tel" required>
+      </p>
+
+      <p>
+        <label for="direction">Направление занятий</label><br>
+        <select id="direction" name="direction" required>
+          <option value="">Выберите направление</option>
+          <option>Подготовка к школе</option>
+          <option>Английский язык</option>
+          <option>Начальная школа</option>
+          <option>Развитие речи</option>
+          <option>Другие занятия</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="comment">Комментарий</label><br>
+        <textarea id="comment" name="comment" rows="4"></textarea>
+      </p>
+
+      <button type="submit">Отправить заявку в WhatsApp</button>
+    </form>
+  </div>
+
+  <p>
+    <a href="index.html">← Вернуться на главную</a>
+  </p>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© Умный кролик — детская студия в Калининграде</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
